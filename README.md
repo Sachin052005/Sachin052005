@@ -1,48 +1,60 @@
-<h1 align="center">Hi 👋, I'm Sachin</h1>
-<h3 align="center">AI & Python Developer | Machine Learning Enthusiast | GenAI Learner</h3>
+<h1 align="center">Hi 👋, I'm Sachin A R</h1>
+
+<h3 align="center">
+Python Developer | Machine Learning Enthusiast | Generative AI Learner
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3500&pause=1000&color=00C4FF&center=true&vCenter=true&width=650&lines=AI+Engineer+in+Progress;Python+Developer;Machine+Learning+Enthusiast;Generative+AI+Learner;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Python+Developer;Generative+AI+Engineer+in+Progress;Machine+Learning+Enthusiast;Django+Developer;Building+AI+Applications;Always+Learning+Something+New+🚀" />
+</p>
+
+<p align="center">
+
+<a href="https://github.com/Sachin052005">
+<img src="https://img.shields.io/github/followers/Sachin052005?label=Followers&style=social"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Sachin052005&label=Profile+Views&color=blue&style=flat"/>
+
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-🎓 Passionate AI & Python Developer
+🎓 B.Tech Computer Science and Business Systems (2026)
 
-💻 Interested in Machine Learning, Deep Learning & Generative AI
+💻 Python Developer passionate about building real-world software and AI applications.
 
-🌱 Currently Learning
+🤖 Currently exploring
 
 - Machine Learning
 - Deep Learning
-- Generative AI
-- AI Agents
+- Large Language Models (LLMs)
 - LangChain
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
 
-🚀 Building Real-Time AI Projects
+🌱 I enjoy solving real-world problems using Python and AI.
 
-📚 Love solving real-world coding problems
-
-🎯 Goal: Become an AI Engineer
+🎯 Goal: Become an AI Engineer and contribute to impactful AI products.
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect with Me
 
 <p align="left">
 
-<a href="https://linkedin.com/in/sachinar">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="mailto:idpsachin@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sachinar/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://github.com/Sachin052005">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="mailto:idpsachin@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
@@ -51,75 +63,139 @@
 
 # 💻 Tech Stack
 
-### Languages
+### 👨‍💻 Programming Languages
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,html,css,mysql"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript"/>
 
 </p>
 
-### AI & Data Science
+---
+
+### 🌐 Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,react"/>
+
+</p>
+
+---
+
+### ⚙️ Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=django,nodejs,express"/>
+
+</p>
+
+---
+
+### 🗄 Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
+</p>
+
+---
+
+### 📊 Data Science & Machine Learning
 
 <p>
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
 
+</p>
+
+<p>
+
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
 
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
 
-</p>
-
-### Frameworks
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express"/>
-
-</p>
-
-### Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,postman,figma"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge"/>
 
 </p>
 
 ---
 
-# 🚀 Current Projects
+### 🤖 Generative AI
 
-✨ AI Weather Assistant
-
-✨ Machine Learning Projects
-
-✨ Employee Salary Prediction
-
-✨ Electricity Consumption Prediction
-
-✨ Vehicle Management System
-
-✨ NumPy Real-world Problems
-
-✨ Linear Regression Projects
-
-✨ AI Agents
+- Large Language Models (LLMs)
+- Prompt Engineering
+- LangChain
+- RAG
+- AI Agents
 
 ---
 
-# 📈 GitHub Stats
+### 🛠 Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter"/>
+
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🛒 Django E-Commerce Website
+
+✔ Authentication
+
+✔ Shopping Cart
+
+✔ Razorpay Payment Integration
+
+✔ Product Search
+
+✔ Category Filtering
+
+✔ Admin Dashboard
+
+✔ Inventory Management
+
+---
+
+## 🌾 Uzhavar Choice
+
+Production-ready corporate website developed using Django.
+
+🌐 Live Website
+
+https://uzhavarchoice.com
+
+---
+
+## 🤖 AI & Machine Learning Projects
+
+✔ Employee Salary Prediction
+
+✔ Electricity Consumption Prediction
+
+✔ House Price Prediction
+
+✔ Student Performance Prediction
+
+✔ AI Weather Assistant
+
+✔ Linear Regression Projects
+
+✔ NumPy Real-world Problems
+
+✔ Vehicle Management System
+
+---
+
+# 📈 GitHub Statistics
 
 <p align="center">
 
@@ -155,24 +231,9 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sachin052005&theme=algolia&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Sachin052005&theme=algolia&column=7"/>
 
 </p>
-
----
-
-# 🛠️ Tools & Technologies
-
-| Category | Technologies |
-|----------|--------------|
-| Programming | Python, Java, C, C++ |
-| AI | Machine Learning, Deep Learning, Generative AI |
-| Libraries | NumPy, Pandas, Scikit-learn |
-| Frontend | HTML, CSS, JavaScript, React |
-| Backend | Node.js, Express |
-| Database | MongoDB, MySQL |
-| Version Control | Git, GitHub |
-| IDE | VS Code |
 
 ---
 
@@ -180,50 +241,57 @@
 
 - Machine Learning
 - Deep Learning
-- LLMs
+- Generative AI
 - LangChain
 - AI Agents
 - Prompt Engineering
-- Computer Vision
+- RAG
+- Hugging Face
 
 ---
 
-# 🎯 2026 Goals
+# 🏅 Achievements
 
-✅ Build 100+ AI Projects
+🏆 NPTEL Cloud Computing — Elite + Silver (Top 2%)
 
-✅ Master Machine Learning
+🏆 NPTEL Industry 4.0 & IIoT — Elite + Gold (Top 2%)
 
-✅ Learn Deep Learning
+🚀 Developed and deployed a live Django website
 
-✅ Contribute to Open Source
+💻 Built multiple Machine Learning and Python projects
 
-✅ Become an AI Engineer
-
----
-
-## 👀 Profile Views
-
-<p align="left">
-
-<img src="https://komarev.com/ghpvc/?username=Sachin052005&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</p>
+📈 Active GitHub contributor
 
 ---
 
-## ☕ Support Me
+# 📊 Coding Activity
+
+```text
+Python            ████████████████████████ 90%
+Machine Learning  ████████████████████     80%
+Generative AI     ███████████████          70%
+Django            █████████████████        75%
+JavaScript        █████████████            65%
+```
+
+---
+
+# 💡 Quote
+
+> "Learning never stops. Every project is one step closer to becoming an AI Engineer."
+
+---
+
+## ☕ Let's Build Something Amazing Together!
 
 ⭐ Star my repositories if you find them useful.
 
-🤝 Let's collaborate on AI and Machine Learning projects.
+🤝 Open to collaborations in Python, Machine Learning, and Generative AI.
 
 ---
 
-<h3 align="center">
-✨ Thanks for visiting my profile! ✨
-</h3>
-
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4FF,100:6A5ACD&height=120&section=footer"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer"/>
+
 </p>
