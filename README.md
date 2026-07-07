@@ -67,7 +67,7 @@ Python Developer | Machine Learning Enthusiast | Generative AI Learner
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript"/>
+<img src="https://skillicons.dev/icons?i=python,java,javascript"/>
 
 </p>
 
@@ -195,44 +195,35 @@ https://uzhavarchoice.com
 
 ---
 
-# 📈 GitHub Statistics
+## 📈 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sachin052005&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin052005&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Sachin052005&show_icons=true&theme=github_dark&rank_icon=github" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin052005&layout=compact&theme=github_dark" height="170"/>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Sachin052005&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com?user=Sachin052005&theme=github-dark&hide_border=true"/>
 </p>
 
 ---
 
-# 📊 Contribution Graph
+## 📊 Contribution Graph
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachin052005&theme=tokyo-night"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachin052005&theme=github-dark"/>
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+## 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sachin052005&theme=algolia&column=7"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Sachin052005&theme=onedark&no-frame=true&margin-w=15"/>
 </p>
 
 ---
