@@ -198,8 +198,8 @@ https://uzhavarchoice.com
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sachin052005&show_icons=true&theme=github_dark&rank_icon=github" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin052005&layout=compact&theme=github_dark" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sachin052005&show_icons=true&theme=github_dark&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin052005&layout=compact&theme=github_dark&hide_border=true" height="170"/>
 </p>
 
 ---
